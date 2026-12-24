@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elmocize12.github.io/ido452/sitemap.xml
